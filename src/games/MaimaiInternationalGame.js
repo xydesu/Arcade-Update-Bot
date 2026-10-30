@@ -14,7 +14,7 @@ const token = process.env.NVIDIA_API_KEY;
 const clientAI = new OpenAI({
     baseURL: appConfig.openai.endpoint,
     apiKey: token,
-    timeout: 30000,
+    timeout: appConfig.openai.timeout || 120000,
 });
 
 // 將圖片下載並轉換成 base64 格式，以確保 NVIDIA API 能正確讀取

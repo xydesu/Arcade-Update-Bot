@@ -93,8 +93,9 @@ module.exports = {
     // NVIDIA API 配置
     openai: {
         endpoint: "https://integrate.api.nvidia.com/v1",
-        model: "moonshotai/kimi-k2.6",
+        model: "minimaxai/minimax-m3.1-flash",
         temperature: 1.00,
-        top_p: 1.00
+        top_p: 1.00,
+        timeout: 120000
     }
 };
