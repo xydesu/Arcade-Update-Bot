@@ -1,5 +1,5 @@
 # Stage 1: Build environment
-FROM node:20-alpine AS builder
+FROM node:22-alpine AS builder
 
 WORKDIR /app
 
@@ -13,7 +13,7 @@ COPY package*.json ./
 RUN npm ci --omit=dev
 
 # Stage 2: Production environment
-FROM node:20-alpine
+FROM node:22-alpine
 
 WORKDIR /app
 
